@@ -1,0 +1,4 @@
+sample,fastq_1,fastq_2,sex
+SAMPLE001,/path/to/SAMPLE001_R1.fastq.gz,/path/to/SAMPLE001_R2.fastq.gz,F
+SAMPLE002,/path/to/SAMPLE002_R1.fastq.gz,/path/to/SAMPLE002_R2.fastq.gz,M
+SAMPLE003,/path/to/SAMPLE003_R1.fastq.gz,/path/to/SAMPLE003_R2.fastq.gz,F

@@ -1,0 +1,30 @@
+# Nextflow working directories
+work/
+.nextflow/
+.nextflow.log*
+
+# Results
+results/
+test_results/
+
+# Large data files
+*.fastq.gz
+*.bam
+*.bai
+*.vcf.gz
+*.tbi
+*.fa
+*.fai
+*.dict
+
+# Logs
+*.log
+*.txt.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
